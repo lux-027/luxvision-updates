@@ -1,8 +1,9 @@
-LuxVision v1.4.5 - Omur Yuzdesi Artik Gercek Pil Sagligi Gibi
+LuxVision v1.4.6 - Gercek FPS, Yeni Boost Tasarimi, Uygulama Filtreleri
 
-- "Omur %" artik iPhone pil sagligi mantiginda: parca sadece surekli
-  yuksek isi/agir yukte calisinca yavasca yipranir, yuzde geri donmez
-- Anlik yuk degisimleri omur yuzdesini artik oynatmiyor - stabil
-- Asinma kalici olarak saklaniyor (hardware-wear.json), kapanip acilsa da korunur
-- Detay penceresinde kalici asinma ve anlik stres ayri gosterilir
-- BOOST sayfasi sag scrollbar varken artik ortalanmis gorunuyor
+- FPS gostergesi artik monitor Hz'ini degil, ondeki oyunun gercek FPS'ini
+  gosterir (Windows Present olaylari); olcum yoksa "FPS --" yazar
+- Kurulu Uygulamalar: ustte kategori filtre butonlari (Kullanilmayan,
+  Kullanilan, Su An Acik, Oyun & Baslatici...); 10 MB alti uygulamalar gizlendi
+- BOOST sayfasi yeniden tasarlandi: sade kadran, adim/ilerleme kutulari
+- Boost ilerleme halkasi artik gercek ilerlemeyi gosteriyor
+- Kategori basliklarinda bozuk gorunen simgeler kaldirildi
